@@ -1,0 +1,49 @@
+/* StylesUber.css
+   Small custom tweaks for UberApp UI.
+   Tailwind is loaded via CDN in HTML. For production compile Tailwind and place here.
+*/
+
+:root {
+  --card-shadow: 0 10px 25px rgba(15, 23, 42, 0.06);
+}
+
+body {
+  font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto,
+    "Helvetica Neue", Arial;
+}
+
+/* card fallback */
+.card {
+  background: white;
+  border-radius: 0.75rem;
+  box-shadow: var(--card-shadow);
+}
+
+/* OTP input style */
+.otp-input {
+  width: 4.5rem;
+  text-align: center;
+}
+
+/* modal-root wrapper used by JS */
+.modal-root {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(0, 0, 0, 0.45);
+  z-index: 50;
+}
+
+/* small helpers */
+.hidden {
+  display: none;
+}
+
+/* responsive max width */
+@media (min-width: 1024px) {
+  .max-w-6xl {
+    max-width: 72rem;
+  }
+}
